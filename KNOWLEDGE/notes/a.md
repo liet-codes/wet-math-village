@@ -1,0 +1,1 @@
+this kind seems like a way to start a mesh-native local-first social media platform

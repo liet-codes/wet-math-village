@@ -1,0 +1,30 @@
+# =============================================================================
+# VILLAGE.toml — Wet Math Village Instance
+# =============================================================================
+# This is a running instance of the Data Village Protocol.
+# Protocol: https://github.com/brookcub/a-data-village
+# =============================================================================
+
+[identity]
+name = "wet-math-village"
+description = "Collaborative research village for wet math, Groovy Commutator, proportional mathematics, and cross-disciplinary computation."
+id = "village-wet-math-001"
+
+[bus]
+root = "_bus"
+task_retention_days = 90
+status_ttl_seconds = 600
+
+[knowledge]
+root = "KNOWLEDGE"
+# Subdirectories for different knowledge types
+canon = "canon"
+digests = "digests"
+notes = "notes"
+vocabulary = "vocabulary"
+
+[subscribers]
+# Agents that participate in this village
+# Each agent subscribes via their own villages.toml
+# Listed here for visibility
+agents = ["liet", "mason"]
